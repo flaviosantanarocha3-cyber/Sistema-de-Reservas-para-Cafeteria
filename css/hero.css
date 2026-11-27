@@ -18,7 +18,7 @@
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-   animation: changebg 10s linear normal infinite;
+   animation: changebg 24s linear normal infinite;
 }
 
 .capa::before {
