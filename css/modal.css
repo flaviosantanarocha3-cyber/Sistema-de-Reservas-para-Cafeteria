@@ -1,0 +1,182 @@
+/* Escondido por padrão e visível apenas quando o MicroModal adiciona .is-open */
+.modal {
+    display: none;
+    position: relative;
+
+
+}
+
+.modal.is-open {
+    display: block;
+}
+
+/* Fundo escuro fixo ocupando a tela toda */
+.modal__overlay {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 9999;
+    
+}
+
+/* Caixa principal do modal */
+
+.modal__container {
+    background: #141414;
+    color: #f5f5f5;
+    width: 100%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    z-index: 10000;
+    
+}
+
+
+
+.modal__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.modal__title {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.modal__close {
+    background: transparent;
+    border: none;
+    color: #f5f5f5;
+    font-size: 1.25rem;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+
+/* Formulário no fluxo normal dentro da caixa */
+.modal__form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.modal__content {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 8px;
+}
+
+.campo-duplo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.campo-reserva {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-reserva label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #e5e5e5;
+}
+
+.campo-reserva input,
+.campo-reserva select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #1f1f1f;
+    color: #f5f5f5;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.campo-reserva input:focus,
+.campo-reserva select:focus {
+    border-color: #c87d4b;
+}
+
+.modal__footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.modal__btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: transparent;
+    color: #f5f5f5;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.modal__btn-primary {
+    background: #c87d4b;
+    border-color: #c87d4b;
+    color: #fff;
+}
+
+
+.modal[aria-hidden="false"] .modal__container {
+    animation: slideFromLeft  1.5s ease forwards;
+}
+
+.modal[aria-hidden="true"] .modal__container {
+    animation: slideToLeft 1.5s ease forwards;
+}
+
+@keyframes slideFromLeft {
+    from {
+        transform: translateX(-100vw);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideToLeft {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100vw);
+    }
+}
+@media (max-width: 480px) {
+    .modal__container {
+        padding: 18px;
+    }
+
+    .campo-duplo {
+        grid-template-columns: 1fr;
+    }
+
+    .modal__footer {
+        flex-direction: column-reverse;
+    }
+
+    .modal__btn {
+        width: 100%;
+    }
+}

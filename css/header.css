@@ -1,0 +1,61 @@
+
+:root {
+    --creme-claro: #f8eedd;
+    --dourado: #E1AD01;
+}
+
+/* ============ TOPO / MENU ============ */
+.topo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+
+}
+
+.menu {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 22px 28px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--creme-claro);
+}
+
+.logo svg {
+    width: 34px;
+    height: 34px;
+    color: var(--dourado);
+}
+
+.links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin-left: auto;
+}
+
+.links a {
+    color: var(--creme-claro);
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    opacity: 0.9;
+    transition: opacity 0.2s, color 0.2s;
+}
+
+.links a:hover {
+    opacity: 1;
+    color: var(--dourado);
+}

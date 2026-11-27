@@ -1,0 +1,451 @@
+:root {
+    --creme-claro: #f8eedd;
+    --dourado: #E1AD01;
+    --creme: #f2e3cd;
+    --caramelo: #c97b2d;
+    --cafe-medio: #2a160b;
+    --cafe-escuro: #1c0f07;
+    --cafe-mais-card-escuro: #050301;
+    --cafe-fundo-escuro: #0d0603;
+    --texto-claro: #d9c6ab;
+
+}
+
+
+/* ============ SOBRE ============ */
+/* ============ SOBRE ============ */
+.sobre {
+    padding: 90px 0 80px;
+
+    /* O gradiente fica primeiro para sobrepor a imagem. 
+       Ajuste o último número (0.85, 0.90, 0.95) para controlar a transparência */
+    background:
+        linear-gradient(180deg,
+            rgba(42, 22, 11, 0.72) 0%,
+            rgba(23, 12, 5, 0.78) 50%,
+            rgba(9, 4, 2, 0.85) 100%),
+        url('../assets/img/img-secao-2/imagem\ \(3\).webp');
+    /* <-- Coloque o caminho da sua imagem aqui */
+
+    /* Configurações essenciais da imagem de fundo */
+    background-size: cover;
+    /* Faz a imagem cobrir toda a seção sem distorcer */
+    background-position: center;
+    /* Centraliza a imagem no bloco */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+
+
+}
+
+.conteudo {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 28px;
+}
+
+.sobre-grade {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 44px;
+    align-items: start;
+}
+
+.etiqueta {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--creme-claro);
+    margin-bottom: 12px;
+}
+
+.sobre-texto h2 {
+    font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+    color: var(--creme);
+    margin-bottom: 16px;
+}
+
+.sobre-texto>p {
+    color: var(--creme-claro);
+    line-height: 1.8;
+    font-size: 0.98rem;
+    margin-bottom: 30px;
+}
+
+.fotos-dupla {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 34px;
+}
+
+.fotos-dupla img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 14px 34px rgba(60, 35, 10, 0.25);
+    transition: transform 0.35s ease;
+}
+
+.fotos-dupla img:hover {
+    transform: scale(1.03);
+}
+
+.atalhos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    background-color: var(--cafe-mais-escuro);
+}
+
+
+
+.atalho {
+    text-align: center;
+    padding: 6px 4px;
+    color: var(--creme);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border-left: 1px solid rgba(60, 35, 10, 0.2);
+    transition: color 0.2s;
+}
+
+.atalho:first-child {
+    border-left: none;
+}
+
+.atalho small {
+    display: block;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--caramelo);
+    margin-top: 4px;
+}
+
+.atalho:hover {
+    color: var(--caramelo);
+
+}
+
+/* cartão alto com foto + legenda */
+.cartao-foto {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 24px 60px rgba(60, 35, 10, 0.3);
+    background: var(--cafe-medio);
+}
+
+.cartao-foto>img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.legenda {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+    background: var(--dourado);
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    box-shadow: 0 12px 30px rgba(20, 10, 4, 0.35);
+}
+
+.legenda svg {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    color: var(--caramelo);
+}
+
+.legenda strong {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1rem;
+    color: var(--cafe-medio);
+}
+
+.legenda span {
+    font-size: 0.8rem;
+    color: #6b5844;
+    line-height: 1.5;
+}
+
+/* ============ PRODUTOS ============ */
+.produtos {
+    background:
+        radial-gradient(800px 400px at 50% 0%, rgba(200, 123, 45, 0.14), transparent 60%),
+        linear-gradient(180deg, #221206, var(--cafe-escuro));
+    padding: 90px 0;
+    text-align: center;
+}
+
+.produtos h2 {
+    color: var(--creme-claro);
+    font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+    margin-bottom: 12px;
+    text-shadow: 0 0 40px rgba(232, 185, 106, 0.3);
+}
+
+.produtos .sub {
+    color: var(--texto-claro);
+    margin-bottom: 44px;
+    font-size: 0.95rem;
+}
+
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    text-align: left;
+}
+
+.cartao {
+    background: linear-gradient(180deg, #311b0c, #221206);
+    border: 1px solid rgba(232, 185, 106, 0.25);
+    border-radius: 20px;
+    padding: 34px 28px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 260px;
+    color: #fff;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.cartao::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(9, 4, 2, 0.10) 0%,
+        rgba(9, 4, 2, 0.65) 55%,
+        rgba(9, 4, 2, 0.95) 100%
+    );
+    z-index: 1;               /* Fica acima da foto, mas abaixo do texto */
+    pointer-events: none;     /* Não atrapalha cliques nos botões/links */
+}
+
+
+.cartoes .cartao:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.cartoes .cartao:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.cartao:hover {
+
+    border-color: rgba(232, 185, 106, 0.6);
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5), 0 0 36px rgba(200, 123, 45, 0.3);
+    transform: translateY(-2px);
+}
+
+.icone {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.9rem;
+    background: rgba(232, 185, 106, 0.12);
+    border: 1px solid rgba(232, 185, 106, 0.4);
+    border-radius: 50%;
+    margin-bottom: 20px;
+    box-shadow: 0 0 22px rgba(232, 185, 106, 0.3);
+}
+/* 2. A imagem ocupa 100% do card e sai da "briga" por espaço */
+.imagem-card {
+    position: absolute;
+    inset: 0;                 /* Atalho para top: 0; right: 0; bottom: 0; left: 0; */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        /* Preenche tudo sem esticar ou distorcer */
+    object-position: center;
+    z-index: 1;               /* Fica na camada mais baixa (fundo) */
+    
+}
+
+.conteudo-card {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 3;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    padding: 8px;
+}
+
+.cartao h3 {
+    color: var(--dourado);
+    font-size: 1.25rem;
+    line-height: 1.25;
+    margin-bottom: 8px;
+}
+
+.cartao p {
+   font-size: 0.925rem;   /* ~15px: legível e elegante sem poluir o card */
+    line-height: 1.45;     /* Ideal para blocos curtos de 2 a 4 linhas */
+    color: rgba(255, 255, 255, 0.85); /* Suaviza o branco para destacar o título */
+    margin: 0;
+    
+}
+
+.preco {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--creme-claro);
+    text-shadow: 0 0 24px rgba(232, 185, 106, 0.4);
+    line-height: 1.1;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 14px rgba(232, 185, 106, 0.35);
+    white-space: nowrap;
+    display: inline-block;
+}
+
+/* ============ NÚMEROS ============ */
+.numeros {
+    background:
+        radial-gradient(700px 340px at 50% 50%, rgba(200, 123, 45, 0.22), transparent 65%),
+        linear-gradient(180deg, #1c0f07, #2a160b 50%, #1c0f07);
+    border-top: 1px solid rgba(232, 185, 106, 0.2);
+    border-bottom: 1px solid rgba(232, 185, 106, 0.2);
+    padding: 70px 0;
+    text-align: center;
+}
+
+.numeros-grade {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    flex-wrap: wrap;
+    margin-bottom: 36px;
+}
+
+.numero strong {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.6rem;
+    color: var(--creme-claro);
+    text-shadow: 0 0 34px rgba(232, 185, 106, 0.5);
+}
+
+.numero span {
+    font-size: 0.82rem;
+    letter-spacing: 1px;
+    color: var(--texto-claro);
+}
+
+/* ============ LOCALIZAÇÃO ============ */
+.local {
+    background: #0d0603;
+    padding: 90px 0;
+
+}
+
+.local h2 {
+    font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+    color: var(--cafe-medio);
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.local .sub {
+    text-align: center;
+    color: #6b5844;
+    margin-bottom: 40px;
+}
+
+.local-grade {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.conteudo h2 {
+
+    color: var(--dourado);
+}
+
+.conteudo .sub {
+
+    color: var(--creme-claro);
+}
+
+.contato {
+    background: var(--cafe-mais-card-escuro);
+    border: 1px solid rgba(60, 35, 10, 0.15);
+    border-radius: 16px;
+    padding: 36px 32px;
+    box-shadow: 0 16px 40px rgba(60, 35, 10, 0.12);
+}
+
+.contato h3 {
+    color: var(--dourado);
+    font-size: 1.4rem;
+    margin-bottom: 22px;
+}
+
+.contato p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--creme-claro);
+    font-size: 0.95rem;
+    padding: 13px 0;
+    border-bottom: 1px dashed rgba(60, 35, 10, 0.2);
+}
+
+.contato p:last-child {
+    border-bottom: none;
+}
+
+.contato b {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, #d08a3e, #e8b96a);
+    border-radius: 50%;
+    font-size: 1.05rem;
+    box-shadow: 0 6px 16px rgba(200, 123, 45, 0.4);
+}
+
+.mapa {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(60, 35, 10, 0.2);
+    box-shadow: 0 16px 40px rgba(60, 35, 10, 0.18);
+    min-height: 320px;
+    background: #e4d3b8;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    border: 0;
+    display: block;
+}

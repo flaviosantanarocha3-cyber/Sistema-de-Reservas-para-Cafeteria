@@ -1,0 +1,230 @@
+:root {
+    --cafe-escuro: #1c0f07;
+    --creme-claro: #f8eedd;
+    --dourado: #E1AD01;
+    --texto-claro: #d9c6ab;
+}
+
+/* ============ CAPA (HERO) ============ */
+.capa {
+    position: relative;
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: var(--cafe-escuro);
+    background-image: url('../assets/img/bg/imagens-comprimidas/video_000-comprimida.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+   animation: changebg 24s linear normal infinite;
+}
+
+.capa::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Garanta que o conteúdo interno fique acima do overlay */
+.capa>* {
+    position: relative;
+    z-index: 1;
+}
+
+.capa-fundo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.capa-sombra {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(700px 420px at 78% 45%, rgba(232, 185, 106, 0.16), transparent 60%),
+        linear-gradient(90deg, rgba(20, 10, 4, 0.88) 0%, rgba(20, 10, 4, 0.55) 45%, rgba(20, 10, 4, 0.25) 100%),
+        linear-gradient(0deg, rgba(20, 10, 4, 0.7), transparent 35%);
+}
+
+.capa-texto {
+    position: relative;
+    z-index: 2;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 120px 28px 140px;
+    width: 100%;
+
+}
+
+.capa-texto h1 {
+    font-size: clamp(2.6rem, 6vw, 4.4rem);
+    color: var(--creme-claro);
+    max-width: 560px;
+    text-shadow: 0 2px 30px rgba(0, 0, 0, 0.6), 0 0 60px rgba(232, 185, 106, 0.25);
+}
+
+.capa-texto h1 em {
+    color:var(--dourado);
+    font-style: italic;
+}
+
+.capa-texto p {
+    margin: 18px 0 30px;
+    max-width: 460px;
+    color: var(--texto-claro);
+    font-size: 1.02rem;
+    line-height: 1.7;
+}
+
+/* ============ FAIXA DE DESTAQUES ============ */
+.faixa {
+    position: relative;
+    z-index: 5;
+    max-width: 760px;
+    margin: -72px auto 0;
+    padding: 0 20px;
+}
+
+.destaques {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: linear-gradient(180deg, #331c0d, #241207);
+    border: 1px solid rgba(232, 185, 106, 0.3);
+    border-radius: 12px;
+    box-shadow: 0 24px 60px rgba(20, 10, 4, 0.5), 0 0 40px rgba(200, 123, 45, 0.2);
+    overflow: hidden;
+}
+
+.destaque {
+    text-align: center;
+    padding: 26px 12px;
+    color: var(--creme-claro);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    line-height: 1.5;
+}
+
+.destaque+.destaque {
+    border-left: 1px solid rgba(232, 185, 106, 0.22);
+}
+
+.destaque svg {
+    width: 34px;
+    height: 34px;
+    color: var(--dourado);
+    margin-bottom: 8px;
+    filter: drop-shadow(0 0 8px rgba(232, 185, 106, 0.5));
+}
+
+.capa-video {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    
+}
+.capa-fundo-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+    filter: brightness(40%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.capa-video .capa-sombra {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.capa-video .capa-texto {
+    position: relative;
+    z-index: 2;
+}
+
+
+    
+video {
+
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    filter: brightness(40%);
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* ============ CAPA-VIDEO (HERO) ============ */
+@keyframes changebg {
+    0% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_000-comprimida.webp');
+    }
+
+    7.6923% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_002-comprimida.webp');
+    }
+
+    15.3846% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_003-comprimida.webp');
+    }
+
+    23.0769% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_004-comprimida.webp');
+    }
+
+    30.7692% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_005-comprimida.webp');
+    }
+
+    38.4615% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_008-comprimida.webp');
+    }
+
+    46.1538% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_009-comprimida.webp');
+    }
+
+    53.8462% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_010-comprimida.webp');
+    }
+
+    61.5385% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_011-comprimida.webp');
+    }
+
+    69.2308% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_012-comprimida.webp');
+    }
+
+    76.9231% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_014-comprimida.webp');
+    }
+
+    84.6154% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_010-comprimida.webp');
+    }
+
+    92.3077% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_012-comprimida.webp');
+    }
+
+    100% {
+        background-image: url('../assets/img/bg/imagens-comprimidas/video_000-comprimida.webp');
+    }
+}

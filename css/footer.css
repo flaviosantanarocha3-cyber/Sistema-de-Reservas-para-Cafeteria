@@ -1,0 +1,19 @@
+:root {
+    --cafe-escuro: #1c0f07;
+    --texto-claro: #d9c6ab;
+    --dourado:#E1AD01;
+}
+
+/* ============ RODAPÉ ============ */
+.rodape {
+    background: var(--cafe-escuro);
+    border-top: 1px solid rgba(232, 185, 106, 0.2);
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--texto-claro);
+    font-size: 0.85rem;
+}
+
+.rodape strong {
+    color: var(--dourado);
+}

@@ -1,0 +1,161 @@
+:root {
+    --cafe-escuro: #1c0f07;
+    --cafe-mais-escuro: #140a04;
+    --cafe-mais-escuro-2: rgb(11, 11, 11);
+    --caramelo: #c97b2d;
+    --dourado: #E1AD01;
+    --creme: #f2e3cd;
+    --creme-claro: #f8eedd;
+    --texto: #2b1a10;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+html {
+    scroll-behavior: smooth;
+
+
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    color: var(--texto);
+    background: var(--cafe-mais-escuro);
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+::selection {
+    background: var(--caramelo);
+    color: #fff;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+/* ============ BOTÕES ============ */
+.botao {
+    display: inline-block;
+    padding: 13px 34px;
+    border: 1.5px solid var(--dourado);
+    border-radius: 4px;
+    color: var(--creme-claro);
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    background: rgb(11, 11, 11);
+    transition: all 0.5s ease;
+}
+
+.botao:hover {
+    
+    color: var(--creme-claro);
+    box-shadow:
+  0 0 10px rgba(255, 215, 0, 0.8),
+  0 0 20px rgba(255, 215, 0, 0.6),
+  0 0 40px rgba(255, 215, 0, 0.4);
+    
+    
+}
+
+.botao-solido {
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    padding: 14px 44px;
+    border: none;
+    border-radius: 4px;
+    background: linear-gradient(135deg, #B8860B, #E1AD01);
+    
+    color: var(--cafe-escuro);
+    font-size: 0.92rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    box-shadow: 0 10px 30px rgba(200, 123, 45, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.botao-solido::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -70%;
+    width: 45%;
+    height: 100%;
+    background: linear-gradient(105deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+    transform: skewX(-5deg);
+    transition: left 0.55s ease;
+}
+
+.botao-solido:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 38px rgba(200, 123, 45, 0.55), 0 0 26px rgba(232, 185, 106, 0.5);
+}
+
+.botao-solido:hover::after {
+    left: 135%;
+}
+
+.container {
+    width: 100%;
+    max-width: 140.8rem;
+    padding: 0 4%;
+}
+
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.8s;
+  animation-timing-function: ease;
+}
+
+::view-transition-old(root) {
+  animation-name: sair;
+}
+
+::view-transition-new(root) {
+  animation-name: entrar;
+}
+
+@keyframes sair {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+}
+
+@keyframes entrar {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
