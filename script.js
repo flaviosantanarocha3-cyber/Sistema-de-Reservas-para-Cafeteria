@@ -190,3 +190,25 @@ window.addEventListener('load', () => {
     video.play().catch(() => { });
 
 });
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    const framesHero = [
+        'assets/img/bg/imagens-comprimidas/video_000-comprimida.webp',
+        'assets/img/bg/imagens-comprimidas/video_002-comprimida.webp',
+        'assets/img/bg/imagens-comprimidas/video_003-comprimida.webp',
+        'assets/img/bg/imagens-comprimidas/video_004-comprimida.webp',
+        'assets/img/bg/imagens-comprimidas/video_005-comprimida.webp',
+        'assets/img/bg/imagens-comprimidas/video_008-comprimida.webp',
+        'assets/img/bg/imagens-comprimidas/video_009-comprimida.webp',
+        'assets/img/bg/imagens-comprimidas/video_010-comprimida.webp',
+        'assets/img/bg/imagens-comprimidas/video_011-comprimida.webp',
+        'assets/img/bg/imagens-comprimidas/video_012-comprimida.webp',
+        'assets/img/bg/imagens-comprimidas/video_014-comprimida.webp',
+    ];
+
+    framesHero.forEach((src) => {
+        const img = new Image();
+        img.src = src;
+    });
+});
