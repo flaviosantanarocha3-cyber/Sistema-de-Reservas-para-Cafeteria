@@ -1,488 +1,751 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- SEO -->
-    <meta name="description"
-        content="Café Aroma — cafeteria artesanal. Cafés especiais, torra própria e um ambiente aconchegante no coração da cidade.">
-    <meta name="keywords"
-        content="cafeteria, café especial, café artesanal, cappuccino, espresso, café gelado, reserva de mesa">
-    <meta name="author" content="Flavio Santana da Rocha">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#3e2723">
+    <meta
+      name="description"
+      content="Café Aroma — cafeteria artesanal. Cafés especiais, torra própria e um ambiente aconchegante no coração da cidade."
+    />
+    <meta
+      name="keywords"
+      content="cafeteria, café especial, café artesanal, cappuccino, espresso, café gelado, reserva de mesa"
+    />
+    <meta name="author" content="Flavio Santana da Rocha" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#3e2723" />
 
     <!-- Open Graph / Compartilhamento (WhatsApp, LinkedIn, Facebook) -->
-    <meta property="og:locale" content="pt_BR">
-    <meta property="og:site_name" content="Café Aroma">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sistema-de-reservas-para-cafeteria-e4k33w4bw.vercel.app/">
-    <meta property="og:title" content="Café Aroma — Cafeteria Artesanal">
-    <meta property="og:description" content="Cada xícara, feita com perfeição. Venha nos visitar!">
-    <meta property="og:image"
-        content="https://sistema-de-reservas-para-cafeteria-e4k33w4bw.vercel.app/assets/img/imagem-hero.webp">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Café Aroma" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://sistema-de-reservas-para-cafeteria-e4k33w4bw.vercel.app/"
+    />
+    <meta property="og:title" content="Café Aroma — Cafeteria Artesanal" />
+    <meta
+      property="og:description"
+      content="Cada xícara, feita com perfeição. Venha nos visitar!"
+    />
+    <meta
+      property="og:image"
+      content="https://sistema-de-reservas-para-cafeteria-e4k33w4bw.vercel.app/assets/img/imagem-hero.webp"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Café Aroma — Cafeteria Artesanal">
-    <meta name="twitter:description" content="Cada xícara, feita com perfeição. Venha nos visitar!">
-    <meta name="twitter:image"
-        content="https://sistema-de-reservas-para-cafeteria-e4k33w4bw.vercel.app/assets/img/imagem-hero.webp">
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Café Aroma — Cafeteria Artesanal" />
+    <meta
+      name="twitter:description"
+      content="Cada xícara, feita com perfeição. Venha nos visitar!"
+    />
+    <meta
+      name="twitter:image"
+      content="https://sistema-de-reservas-para-cafeteria-e4k33w4bw.vercel.app/assets/img/imagem-hero.webp"
+    />
 
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/32x32.ico">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon/favicon-48x48.png">
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon/favicon-64x64.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-    
+    <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/32x32.ico" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/favicon/favicon-16x16.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="48x48"
+      href="/favicon/favicon-48x48.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="/favicon/favicon-64x64.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="96x96"
+      href="/favicon/favicon-96x96.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/favicon/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="/site.webmanifest" />
+
     <!-- Open Graph / Compartilhamento -->
-    <meta property="og:title" content="Café Aroma — Cafeteria Artesanal">
-    <meta property="og:description" content="Cada xícara, feita com perfeição. Venha nos visitar!">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sistema-de-reservas-para-cafeteria-e4k33w4bw.vercel.app/">
-    <meta property="og:image"
-        content="https://sistema-de-reservas-para-cafeteria-e4k33w4bw.vercel.app/assets/img/imagem-hero.webp">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:title" content="Café Aroma — Cafeteria Artesanal" />
+    <meta
+      property="og:description"
+      content="Cada xícara, feita com perfeição. Venha nos visitar!"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://sistema-de-reservas-para-cafeteria-e4k33w4bw.vercel.app/"
+    />
+    <meta
+      property="og:image"
+      content="https://sistema-de-reservas-para-cafeteria-e4k33w4bw.vercel.app/assets/img/imagem-hero.webp"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <!-- Conexão antecipada com servidores de fonte -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <!-- Fontes -->
     <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;600;700&display=swap"
-        rel="stylesheet">
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Estilos das bibliotecas (coloque antes dos seus arquivos CSS) -->
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
 
     <!-- CSS do projeto -->
-    <link rel="stylesheet" href="css/geral.css">
-    <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/hero.css">
-    <link rel="stylesheet" href="css/section.css">
-    <link rel="stylesheet" href="css/modal.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/geral.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/section.css" />
+    <link rel="stylesheet" href="css/modal.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
 
     <title>Café Aroma — Cafeteria Artesanal-pagina 2</title>
-</head>
+  </head>
 
-<body>
-
+  <body>
     <!-- ==================== TOPO / MENU ==================== -->
     <header class="topo">
-        <div class="container">
-            <nav class="menu">
-                <a class="logo" href="#home">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M4 10 h12 v5 a4 4 0 0 1 -4 4 H8 a4 4 0 0 1 -4 -4 Z" />
-                        <path d="M16 11 h1.5 a2.5 2.5 0 0 1 0 5 H16" />
-                        <path d="M8 3 c -1 1.2 -1 2.2 0 3.2 M12 3 c -1 1.2 -1 2.2 0 3.2" />
-                    </svg>
-                    Café Aroma
-                </a>
+      <div class="container">
+        <nav class="menu">
+          <a class="logo" href="#home">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 10 h12 v5 a4 4 0 0 1 -4 4 H8 a4 4 0 0 1 -4 -4 Z" />
+              <path d="M16 11 h1.5 a2.5 2.5 0 0 1 0 5 H16" />
+              <path
+                d="M8 3 c -1 1.2 -1 2.2 0 3.2 M12 3 c -1 1.2 -1 2.2 0 3.2"
+              />
+            </svg>
+            Café Aroma
+          </a>
 
-                <ul class="links">
-                    <li><a href="#home">Início</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#produtos">Produtos</a></li>
-                    <li><a href="#local">Localização</a></li>
-                </ul>
+          <ul class="links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#local">Localização</a></li>
+          </ul>
 
-                <a class="botao" href="#local">Reservar</a>
-            </nav>
-        </div>
+          <a class="botao" href="#local">Reservar</a>
+        </nav>
+      </div>
     </header>
 
     <main>
-        <div class="container">
-            <!-- ==================== CAPA (HERO) ==================== -->
-            <section class="capa" id="home">
+      <div class="container">
+        <!-- ==================== CAPA (HERO) ==================== -->
+        <section class="capa" id="home">
+          <div class="capa-sombra"></div>
 
-                <div class="capa-sombra"></div>
+          <div class="capa-texto">
+            <h1
+              data-aos="fade-right"
+              data-aos-duration="2000"
+              data-aos-easing="ease-out-quart"
+              data-aos-delay="0"
+            >
+              Cada xícara, um toque <em>especial</em>
+            </h1>
+            <p
+              data-aos="fade-left"
+              data-aos-duration="1500"
+              data-aos-easing="ease-out-quart"
+              data-aos-delay="150"
+            >
+              150 Cafés especiais extraídos na hora e um ambiente acolhedor no
+              coração da cidade para você desacelerar.
+            </p>
+            <a class="botao-solido" href="#produtos">Ver Cardápio</a>
+          </div>
+        </section>
 
-                <div class="capa-texto">
-                    <h1 data-aos="fade-right" data-aos-duration="2000" data-aos-easing="ease-out-quart"
-                        data-aos-delay="0">Cada xícara, um toque <em>especial</em></h1>
-                    <p data-aos="fade-left" data-aos-duration="1500" data-aos-easing="ease-out-quart"
-                        data-aos-delay="150">150
-                        Cafés especiais extraídos na hora e um ambiente acolhedor no coração da cidade para você
-                        desacelerar.
+        <!-- ==================== FAIXA DE DESTAQUES ==================== -->
+        <div class="faixa" data-aos="fade-up" data-aos-duration="2000">
+          <div class="destaques">
+            <div class="destaque">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M12 2c3.5 3.5 5 6.8 5 9.8a5 5 0 0 1-10 0C7 8.8 8.5 5.5 12 2Z"
+                />
+              </svg>
+              <div>Torra Fresca</div>
+            </div>
+
+            <div class="destaque">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+              <div>Feito na Hora</div>
+            </div>
+
+            <div class="destaque">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"
+                />
+              </svg>
+              <div>Grãos Especiais</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== SOBRE ==================== -->
+        <section class="sobre" id="sobre">
+          <div class="conteudo">
+            <div class="sobre-grade">
+              <div
+                class="sobre-texto"
+                data-aos="fade-right"
+                data-aos-duration="2000"
+                data-aos-easing="ease-out-quart"
+              >
+                <span class="etiqueta">NOSSA HISTÓRIA</span>
+                <h2>Do campo à sua mesa com responsabilidade.</h2>
+                <p>
+                  Nosso café arábica é cuidadosamente selecionado para garantir
+                  excelência em cada grão. Cada torra é realizada artesanalmente
+                  para proporcionar equilíbrio, aroma marcante e sabor
+                  incomparável.
+                </p>
+
+                <div class="fotos-dupla">
+                  <img
+                    src="assets/img/img-secao-2/imagem (1).webp"
+                    alt="Grãos de café recém-torrados"
+                  />
+                  <img
+                    src="assets/img/img-secao-2/imagem (2).webp"
+                    alt="Extração de café artesanal"
+                  />
+                </div>
+
+                <div class="atalhos">
+                  <a class="atalho" href="#produtos">
+                    Torra Própria
+                    <small>Lotes selecionados</small>
+                  </a>
+                  <a class="atalho" href="#produtos">
+                    Baristas
+                    <small>Extração precisa</small>
+                  </a>
+                  <a class="atalho" href="#local">
+                    Ambiente
+                    <small>Calmo e acolhedor</small>
+                  </a>
+                </div>
+              </div>
+
+              <div class="cartao-foto">
+                <div class="legenda">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M4 10 h12 v5 a4 4 0 0 1 -4 4 H8 a4 4 0 0 1 -4 -4 Z"
+                    />
+                    <path d="M16 11 h1.5 a2.5 2.5 0 0 1 0 5 H16" />
+                  </svg>
+                  <div>
+                    <strong>Experiência Artesanal</strong>
+                    <span
+                      >Cada preparo respeita o tempo, a temperatura e a origem
+                      do grão.</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== PRODUTOS ==================== -->
+        <section class="produtos" id="produtos">
+          <div
+            class="conteudo"
+            data-aos="fade-right"
+            data-aos-duration="2000"
+            data-aos-easing="ease-out-quart"
+          >
+            <h2>Nossos Cafés Especiais</h2>
+            <p class="sub">Clássicos e criações da casa preparados na hora.</p>
+
+            <!-- Contêiner principal do Swiper -->
+            <div class="cartoes swiper">
+              <!-- Wrapper obrigatório que agrupa os slides -->
+              <div class="swiper-wrapper">
+                <!-- CARD 1 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem (1).webp"
+                      class="imagem-card"
+                      alt="Espresso Artesanal"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>1-Espresso Artesanal</h3>
+                    <p>
+                      Encorpado, crema aveludada e notas intensas de cacau e
+                      caramelo.
                     </p>
-                    <a class="botao-solido" href="#produtos">Ver Cardápio</a>
-                </div>
-            </section>
+                    <div class="preco">R$ 9,00</div>
+                  </div>
+                </article>
 
-            <!-- ==================== FAIXA DE DESTAQUES ==================== -->
-            <div class="faixa" data-aos="fade-up" data-aos-duration="2000">
-                <div class="destaques">
-                    <div class="destaque">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 2c3.5 3.5 5 6.8 5 9.8a5 5 0 0 1-10 0C7 8.8 8.5 5.5 12 2Z" />
-                        </svg>
-                        <div>Torra Fresca</div>
-                    </div>
+                <!-- CARD 2 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem (10).webp "
+                      class="imagem-card"
+                      alt="Cappuccino Cremoso"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>2-Cappuccino Cremoso</h3>
+                    <p>
+                      Espresso duplo, leite vaporizado na textura ideal e toque
+                      de canela.
+                    </p>
+                    <div class="preco">R$ 14,50</div>
+                  </div>
+                </article>
 
-                    <div class="destaque">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="9" />
-                            <path d="M12 7v5l3 2" />
-                        </svg>
-                        <div>Feito na Hora</div>
-                    </div>
+                <!-- CARD 3 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem (2).webp"
+                      class="imagem-card"
+                      alt="Iced Caramel Latte"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>3-Iced Caramel Latte</h3>
+                    <p>
+                      Combinação refrescante de café frio, leite e calda
+                      artesanal de caramelo.
+                    </p>
+                    <div class="preco">R$ 16,00</div>
+                  </div>
+                </article>
 
-                    <div class="destaque">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z" />
-                        </svg>
-                        <div>Grãos Especiais</div>
-                    </div>
-                </div>
+                <!-- CARD 4 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem (3).webp  "
+                      class="imagem-card"
+                      alt="Mocha Artesanal"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>4-Mocha Artesanal</h3>
+                    <p>
+                      Espresso encorpado, chocolate meio amargo e leite
+                      vaporizado com finalização cremosa..
+                    </p>
+                    <div class="preco">R$ 15,50</div>
+                  </div>
+                </article>
+
+                <!-- CARD 5 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem (4).webp"
+                      class="imagem-card"
+                      alt="Latte Mel & Canela"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>5-Latte Mel & Canela</h3>
+                    <p>
+                      Café especial, leite aveludado, mel artesanal e um
+                      delicado toque de canela.
+                    </p>
+                    <div class="preco">R$ 13,90</div>
+                  </div>
+                </article>
+
+                <!-- CARD 6 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem (5).webp"
+                      class="imagem-card"
+                      alt="Frappé de Baunilha"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>6-Frappé de Baunilha</h3>
+                    <p>
+                      Bebida gelada à base de café, leite e baunilha, finalizada
+                      com chantilly leve.
+                    </p>
+                    <div class="preco">R$ 18,00</div>
+                  </div>
+                </article>
+
+                <!-- CARD 7 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem (6).webp"
+                      class="imagem-card"
+                      alt="Cappuccino Avelã Premium"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>7-Cappuccino Avelã Premium</h3>
+                    <p>
+                      Espresso duplo, creme de leite vaporizado e aroma intenso
+                      de avelã.
+                    </p>
+                    <div class="preco">R$ 16,50</div>
+                  </div>
+                </article>
+
+                <!-- CARD 8 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem (7).webp"
+                      class="imagem-card"
+                      alt="Iced Caramel Latte"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>8-Macchiato Caramelo</h3>
+                    <p>
+                      Espresso duplo marcado com espuma de leite cremosa e fios
+                      de caramelo artesanal..
+                    </p>
+                    <div class="preco">R$ 15,00</div>
+                  </div>
+                </article>
+
+                <!-- CARD 9 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem (8).webp"
+                      class="imagem-card"
+                      alt="Chocolate Quente Cremoso"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>9-Chocolate Quente Cremoso</h3>
+                    <p>
+                      Chocolate selecionado, leite integral e textura
+                      extremamente aveludada.
+                    </p>
+                    <div class="preco">R$ 14,00</div>
+                  </div>
+                </article>
+
+                <!-- CARD 10 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem (9).webp"
+                      class="imagem-card"
+                      alt="Iced Caramel Latte"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>10-Affogato Artesanal</h3>
+                    <p>
+                      Bola de sorvete de creme banhada na hora com um shot
+                      quente de espresso encorpado..
+                    </p>
+                    <div class="preco">R$ 17,00</div>
+                  </div>
+                </article>
+
+                <!-- CARD 11 -->
+                <article class="cartao swiper-slide">
+                  <div>
+                    <img
+                      src="./assets/img/cards/imagem11.webp"
+                      class="imagem-card"
+                      alt="Cold Brew Caramelo"
+                    />
+                  </div>
+                  <div class="conteudo-card">
+                    <h3>11=Cold Brew Caramelo</h3>
+                    <p>
+                      Café extraído lentamente a frio com notas suaves e calda
+                      artesanal de caramelo.
+                    </p>
+                    <div class="preco">R$ 17,50</div>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Paginação (bolinhas inferiores) -->
+              <div class="swiper-pagination"></div>
+
+              <!-- Botões de navegação (setas laterais) -->
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-button-next"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== NÚMEROS ==================== -->
+        <section class="numeros">
+          <div class="conteudo">
+            <div class="numeros-grade">
+              <div class="numero">
+                <strong>+12</strong>
+                <span>ORIGENS SELECIONADAS</span>
+              </div>
+              <div class="numero">
+                <strong>100%</strong>
+                <span>CAFÉ ARÁBICA ESPECIAL</span>
+              </div>
+              <div class="numero">
+                <strong>7 DIAS</strong>
+                <span>ABERTO PARA VOCÊ</span>
+              </div>
             </div>
 
-            <!-- ==================== SOBRE ==================== -->
-            <section class="sobre" id="sobre">
-                <div class="conteudo">
-                    <div class="sobre-grade">
-                        <div class="sobre-texto" data-aos="fade-right" data-aos-duration="2000"
-                            data-aos-easing="ease-out-quart">
-                            <span class="etiqueta">NOSSA HISTÓRIA</span>
-                            <h2>Do campo à sua mesa com responsabilidade.</h2>
-                            <p>
-                                Nosso café arábica é cuidadosamente selecionado para garantir excelência em cada grão.
-                                Cada torra é realizada artesanalmente para proporcionar equilíbrio, aroma marcante e
-                                sabor incomparável.
-                            </p>
+            <a
+              class="botao-solido"
+              href="#local"
+              data-micromodal-trigger="modal-reserva"
+              >Reservar Mesa</a
+            >
+          </div>
+        </section>
 
-                            <div class="fotos-dupla">
-                                <img src="assets/img/img-secao-2/imagem (1).webp" alt="Grãos de café recém-torrados">
-                                <img src="assets/img/img-secao-2/imagem (2).webp" alt="Extração de café artesanal">
-                            </div>
+        <!-- ==================== LOCALIZAÇÃO ==================== -->
+        <div>
+          <section
+            class="local"
+            id="local"
+            data-aos="fade-up"
+            data-aos-duration="3000"
+          >
+            <div
+              class="conteudo"
+              data-aos="fade-up"
+              data-aos-anchor-placement="center-bottom"
+            >
+              <h2>Venha nos Visitar</h2>
+              <p class="sub">
+                Um refúgio acolhedor no centro para sua pausa do dia.
+              </p>
 
-                            <div class="atalhos">
-                                <a class="atalho" href="#produtos">
-                                    Torra Própria
-                                    <small>Lotes selecionados</small>
-                                </a>
-                                <a class="atalho" href="#produtos">
-                                    Baristas
-                                    <small>Extração precisa</small>
-                                </a>
-                                <a class="atalho" href="#local">
-                                    Ambiente
-                                    <small>Calmo e acolhedor</small>
-                                </a>
-                            </div>
-                        </div>
-
-                        <div class="cartao-foto">
-
-                            <div class="legenda">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                                    stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M4 10 h12 v5 a4 4 0 0 1 -4 4 H8 a4 4 0 0 1 -4 -4 Z" />
-                                    <path d="M16 11 h1.5 a2.5 2.5 0 0 1 0 5 H16" />
-                                </svg>
-                                <div>
-                                    <strong>Experiência Artesanal</strong>
-                                    <span>Cada preparo respeita o tempo, a temperatura e a origem do grão.</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+              <div class="local-grade">
+                <div class="contato">
+                  <h3>Informações e Contato</h3>
+                  <p>
+                    <b
+                      ><img
+                        src="./assets/img/icones/localizacao.webp"
+                        alt="localizacao"
+                    /></b>
+                    Rua das Acácias, 245 — Centro
+                  </p>
+                  <p>
+                    <b
+                      ><img
+                        src="./assets/img/icones/relogio.webp"
+                        alt="relogio"
+                    /></b>
+                    Seg a Sáb: 08h às 20h | Dom: 09h às 17h
+                  </p>
+                  <p>
+                    <b><img src="./assets/img/icones/zap.svg " alt="fone" /></b>
+                    (11) 99999-9999
+                  </p>
+                  <p>
+                    <b
+                      ><img
+                        src="./assets/img/icones/imagem (2).svg "
+                        alt="rede-social"
+                    /></b>
+                    contato@cafearoma.com.br
+                  </p>
                 </div>
-            </section>
 
-            <!-- ==================== PRODUTOS ==================== -->
-            <section class="produtos" id="produtos">
-                <div class="conteudo" data-aos="fade-right" data-aos-duration="2000" data-aos-easing="ease-out-quart">
-                    <h2>Nossos Cafés Especiais</h2>
-                    <p class="sub">Clássicos e criações da casa preparados na hora.</p>
-
-                    <!-- Contêiner principal do Swiper -->
-                    <div class="cartoes swiper">
-
-                        <!-- Wrapper obrigatório que agrupa os slides -->
-                        <div class="swiper-wrapper">
-
-                            <!-- CARD 1 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem (1).webp" class="imagem-card"
-                                        alt="Espresso Artesanal"></div>
-                                <div class="conteudo-card">
-                                    <h3>Espresso Artesanal</h3>
-                                    <p>Encorpado, crema aveludada e notas intensas de cacau e caramelo.</p>
-                                    <div class="preco">R$ 9,00</div>
-                                </div>
-                            </article>
-
-                            <!-- CARD 2 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem (10).webp " class="imagem-card"
-                                        alt="Cappuccino Cremoso"></div>
-                                <div class="conteudo-card">
-                                    <h3>Cappuccino Cremoso</h3>
-                                    <p>Espresso duplo, leite vaporizado na textura ideal e toque de canela.</p>
-                                    <div class="preco">R$ 14,50</div>
-                                </div>
-                            </article>
-
-                            <!-- CARD 3 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem (2).webp" class="imagem-card"
-                                        alt="Iced Caramel Latte"></div>
-                                <div class="conteudo-card">
-                                    <h3>Iced Caramel Latte</h3>
-                                    <p>Combinação refrescante de café frio, leite e calda artesanal de caramelo.</p>
-                                    <div class="preco">R$ 16,00</div>
-                                </div>
-                            </article>
-
-                            <!-- CARD 4 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem (3).webp  " class="imagem-card"
-                                        alt="Mocha Artesanal"></div>
-                                <div class="conteudo-card">
-                                    <h3>Mocha Artesanal</h3>
-                                    <p>Espresso encorpado, chocolate meio amargo e leite vaporizado com finalização
-                                        cremosa..</p>
-                                    <div class="preco">R$ 15,50</div>
-                                </div>
-                            </article>
-
-                            <!-- CARD 5 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem (4).webp" class="imagem-card"
-                                        alt="Latte Mel & Canela"></div>
-                                <div class="conteudo-card">
-                                    <h3>Latte Mel & Canela</h3>
-                                    <p>Café especial, leite aveludado, mel artesanal e um delicado toque de canela.</p>
-                                    <div class="preco">R$ 13,90</div>
-                                </div>
-                            </article>
-
-                            <!-- CARD 6 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem (5).webp" class="imagem-card"
-                                        alt="Frappé de Baunilha"></div>
-                                <div class="conteudo-card">
-                                    <h3>Frappé de Baunilha</h3>
-                                    <p>Bebida gelada à base de café, leite e baunilha, finalizada com chantilly leve.
-                                    </p>
-                                    <div class="preco">R$ 18,00</div>
-                                </div>
-                            </article>
-
-                            <!-- CARD 7 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem (6).webp" class="imagem-card"
-                                        alt="Cappuccino Avelã Premium"></div>
-                                <div class="conteudo-card">
-                                    <h3>Cappuccino Avelã Premium</h3>
-                                    <p>Espresso duplo, creme de leite vaporizado e aroma intenso de avelã.</p>
-                                    <div class="preco">R$ 16,50</div>
-                                </div>
-                            </article>
-
-                            <!-- CARD 8 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem (7).webp" class="imagem-card"
-                                        alt="Iced Caramel Latte"></div>
-                                <div class="conteudo-card">
-                                    <h3>Macchiato Caramelo</h3>
-                                    <p>Espresso duplo marcado com espuma de leite cremosa e fios de caramelo artesanal..
-                                    </p>
-                                    <div class="preco">R$ 15,00</div>
-                                </div>
-                            </article>
-
-                            <!-- CARD 9 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem (8).webp" class="imagem-card"
-                                        alt="Chocolate Quente Cremoso"></div>
-                                <div class="conteudo-card">
-                                    <h3>Chocolate Quente Cremoso</h3>
-                                    <p>Chocolate selecionado, leite integral e textura extremamente aveludada.</p>
-                                    <div class="preco">R$ 14,00</div>
-                                </div>
-                            </article>
-
-                            <!-- CARD 10 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem (9).webp" class="imagem-card"
-                                        alt="Iced Caramel Latte"></div>
-                                <div class="conteudo-card">
-                                    <h3>Affogato Artesanal</h3>
-                                    <p>Bola de sorvete de creme banhada na hora com um shot quente de espresso
-                                        encorpado..</p>
-                                    <div class="preco">R$ 17,00</div>
-                                </div>
-                            </article>
-
-                            <!-- CARD 11 -->
-                            <article class="cartao swiper-slide">
-                                <div><img src="./assets/img/cards/imagem11.webp" class="imagem-card"
-                                        alt="Cold Brew Caramelo"> </div>
-                                <div class="conteudo-card">
-                                    <h3>Cold Brew Caramelo</h3>
-                                    <p>Café extraído lentamente a frio com notas suaves e calda artesanal de caramelo.
-                                    </p>
-                                    <div class="preco">R$ 17,50</div>
-                                </div>
-                            </article>
-
-                        </div>
-
-                        <!-- Paginação (bolinhas inferiores) -->
-                        <div class="swiper-pagination"></div>
-
-                        <!-- Botões de navegação (setas laterais) -->
-                        <div class="swiper-button-prev"></div>
-                        <div class="swiper-button-next"></div>
-
-                    </div>
+                <div class="mapa">
+                  <iframe
+                    title="Localização do Café Aroma"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-46.66%2C-23.56%2C-46.64%2C-23.54&amp;layer=mapnik"
+                    loading="lazy"
+                  ></iframe>
                 </div>
-            </section>
-
-            <!-- ==================== NÚMEROS ==================== -->
-            <section class="numeros">
-                <div class="conteudo">
-                    <div class="numeros-grade">
-                        <div class="numero">
-                            <strong>+12</strong>
-                            <span>ORIGENS SELECIONADAS</span>
-                        </div>
-                        <div class="numero">
-                            <strong>100%</strong>
-                            <span>CAFÉ ARÁBICA ESPECIAL</span>
-                        </div>
-                        <div class="numero">
-                            <strong>7 DIAS</strong>
-                            <span>ABERTO PARA VOCÊ</span>
-                        </div>
-                    </div>
-
-                    <a class="botao-solido" href="#local" data-micromodal-trigger="modal-reserva">Reservar Mesa</a>
-                </div>
-            </section>
-
-            <!-- ==================== LOCALIZAÇÃO ==================== -->
-            <div>
-                <section class="local" id="local" data-aos="fade-up" data-aos-duration="3000">
-                    <div class="conteudo" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
-                        <h2>Venha nos Visitar</h2>
-                        <p class="sub">Um refúgio acolhedor no centro para sua pausa do dia.</p>
-
-                        <div class="local-grade">
-                            <div class="contato">
-                                <h3>Informações e Contato</h3>
-                                <p><b><img src="./assets/img/icones/localizacao.webp" alt="localizacao"></b> Rua das
-                                    Acácias, 245 — Centro</p>
-                                <p><b><img src="./assets/img/icones/relogio.webp" alt="relogio"></b> Seg a Sáb: 08h às
-                                    20h | Dom: 09h às 17h</p>
-                                <p><b><img src="./assets/img/icones/zap.svg " alt="fone"></b> (11) 99999-9999</p>
-                                <p><b><img src="./assets/img/icones/imagem (2).svg " alt="rede-social"></b>
-                                    contato@cafearoma.com.br</p>
-                            </div>
-
-                            <div class="mapa">
-                                <iframe title="Localização do Café Aroma"
-                                    src="https://www.openstreetmap.org/export/embed.html?bbox=-46.66%2C-23.56%2C-46.64%2C-23.54&amp;layer=mapnik"
-                                    loading="lazy"></iframe>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+              </div>
             </div>
+          </section>
+        </div>
+      </div>
     </main>
 
     <div class="modal" id="modal-reserva" aria-hidden="true">
-        <div class="modal__overlay" tabindex="-1" data-micromodal-close>
-            <div class="modal__container" role="dialog" aria-modal="true" aria-labelledby="modal-reserva-title">
-                <header class="modal__header">
-                    <h2 class="modal__title" id="modal-reserva-title">
-                        Fazer sua reserva
-                    </h2>
-                    <button type="button" class="modal__close" aria-label="Fechar modal" data-micromodal-close>
-                        ✕
-                    </button>
-                </header>
+      <div class="modal__overlay" tabindex="-1" data-micromodal-close>
+        <div
+          class="modal__container"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="modal-reserva-title"
+        >
+          <header class="modal__header">
+            <h2 class="modal__title" id="modal-reserva-title">
+              Fazer sua reserva
+            </h2>
+            <button
+              type="button"
+              class="modal__close"
+              aria-label="Fechar modal"
+              data-micromodal-close
+            >
+              ✕
+            </button>
+          </header>
 
-                <form id="form-reserva" class="modal__form">
-                    <div class="modal__content" id="modal-reserva-content">
-                        <div class="campo-reserva">
-                            <label for="reserva-nome">Seu nome</label>
-                            <input type="text" id="reserva-nome" name="nome" placeholder="Ex.: Ana Silva" required>
-                        </div>
+          <form id="form-reserva" class="modal__form">
+            <div class="modal__content" id="modal-reserva-content">
+              <div class="campo-reserva">
+                <label for="reserva-nome">Seu nome</label>
+                <input
+                  type="text"
+                  id="reserva-nome"
+                  name="nome"
+                  placeholder="Ex.: Ana Silva"
+                  required
+                />
+              </div>
 
-                        <div class="campo-reserva">
-                            <label for="reserva-telefone">WhatsApp / Telefone</label>
-                            <input type="tel" id="reserva-telefone" name="telefone" placeholder="(11) 99999-9999"
-                                required>
-                        </div>
+              <div class="campo-reserva">
+                <label for="reserva-telefone">WhatsApp / Telefone</label>
+                <input
+                  type="tel"
+                  id="reserva-telefone"
+                  name="telefone"
+                  placeholder="(11) 99999-9999"
+                  required
+                />
+              </div>
 
-                        <div class="campo-duplo">
-                            <div class="campo-reserva">
-                                <label for="reserva-data">Data</label>
-                                <input type="date" id="reserva-data" name="data" required>
-                            </div>
+              <div class="campo-duplo">
+                <div class="campo-reserva">
+                  <label for="reserva-data">Data</label>
+                  <input type="date" id="reserva-data" name="data" required />
+                </div>
 
-                            <div class="campo-reserva">
-                                <label for="reserva-hora">Horário</label>
-                                <input type="time" id="reserva-hora" name="hora" required>
-                            </div>
-                        </div>
+                <div class="campo-reserva">
+                  <label for="reserva-hora">Horário</label>
+                  <input type="time" id="reserva-hora" name="hora" required />
+                </div>
+              </div>
 
-                        <div class="campo-reserva">
-                            <label for="reserva-pessoas">Quantidade de pessoas</label>
-                            <select id="reserva-pessoas" name="pessoas" required>
-                                <option value="1 pessoa">1 pessoa</option>
-                                <option value="2 pessoas" selected>2 pessoas</option>
-                                <option value="3 pessoas">3 pessoas</option>
-                                <option value="4 pessoas">4 pessoas</option>
-                                <option value="5 ou mais pessoas">5 ou mais pessoas</option>
-                            </select>
-                        </div>
+              <div class="campo-reserva">
+                <label for="reserva-pessoas">Quantidade de pessoas</label>
+                <select id="reserva-pessoas" name="pessoas" required>
+                  <option value="1 pessoa">1 pessoa</option>
+                  <option value="2 pessoas" selected>2 pessoas</option>
+                  <option value="3 pessoas">3 pessoas</option>
+                  <option value="4 pessoas">4 pessoas</option>
+                  <option value="5 ou mais pessoas">5 ou mais pessoas</option>
+                </select>
+              </div>
 
-                        <div class="campo-reserva">
-                            <label for="reserva-obs">Observação (opcional)</label>
-                            <input type="text" id="reserva-obs" name="obs" placeholder="Ex.: Mesa próxima à janela">
-                        </div>
-                    </div>
-
-                    <footer class="modal__footer">
-                        <button type="button" class="modal__btn" data-micromodal-close>
-                            Cancelar
-                        </button>
-                        <button type="submit" class="modal__btn modal__btn-primary">
-                            Confirmar Reserva
-                        </button>
-                    </footer>
-                </form>
+              <div class="campo-reserva">
+                <label for="reserva-obs">Observação (opcional)</label>
+                <input
+                  type="text"
+                  id="reserva-obs"
+                  name="obs"
+                  placeholder="Ex.: Mesa próxima à janela"
+                />
+              </div>
             </div>
+
+            <footer class="modal__footer">
+              <button type="button" class="modal__btn" data-micromodal-close>
+                Cancelar
+              </button>
+              <button type="submit" class="modal__btn modal__btn-primary">
+                Confirmar Reserva
+              </button>
+            </footer>
+          </form>
         </div>
+      </div>
     </div>
 
     <!-- ==================== RODAPÉ ==================== -->
     <div class="container">
-        <footer class="rodape">
-            <p>&copy; 2026 <strong>Café Aroma</strong> — Todos os direitos reservados.</p>
-        </footer>
+      <footer class="rodape">
+        <p>
+          &copy; 2026 <strong>Café Aroma</strong> — Todos os direitos
+          reservados.
+        </p>
+      </footer>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
@@ -490,6 +753,34 @@
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
-</body>
-
+  </body>
 </html>
+<!-- ==================== LOCALIZAÇÃO ==================== -->
+<div>
+    <section class="local" id="local" data-aos="fade-up" data-aos-duration="3000">
+        <div class="conteudo" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
+            <h2>Venha nos Visitar</h2>
+            <p class="sub">Um refúgio acolhedor no centro para sua pausa do dia.</p>
+
+            <div class="local-grade">
+                <div class="contato">
+                    <h3>Informações e Contato</h3>
+                    <p><b><img src="./assets/img/icones/localizacao.webp" alt="localizacao"></b> Rua das
+                        Acácias, 245 — Centro</p>
+                    <p><b><img src="./assets/img/icones/relogio.webp" alt="relogio"></b> Seg a Sáb: 08h às
+                        20h | Dom: 09h às 17h</p>
+                    <p><b><img src="./assets/img/icones/zap.svg" alt="fone"></b> (11) 99999-9999</p>
+                    <p><b><img src="./assets/img/icones/imagem (2).svg" alt="rede-social"></b>
+                        contato@cafearoma.com.br</p>
+                </div>
+
+                <div class="mapa">
+                    <iframe title="Localização do Café Aroma"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-46.66%2C-23.56%2C-46.64%2C-23.54&amp;layer=mapnik"
+                        loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+</main>
